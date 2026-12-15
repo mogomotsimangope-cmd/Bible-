@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Steadfast</string>
+    <string name="accessibility_service_description">Monitors foreground app launches to protect locked apps for personal recovery and parental controls.</string>
+    <string name="device_admin_label">Steadfast Guardian Protection</string>
+    <string name="device_admin_description">Helps parents prevent accidental removal or tampering of protection settings on a child device.</string>
+    <string name="notification_channel_inspiration_name">Daily Spiritual Inspiration</string>
+    <string name="notification_channel_inspiration_desc">Daily motivational Bible, Quran, and recovery reminders.</string>
+    <string name="notification_channel_shield_name">Protection Shield Status</string>
+    <string name="notification_channel_shield_desc">Persistent status indicator for active content filter and app lock.</string>
+</resources>

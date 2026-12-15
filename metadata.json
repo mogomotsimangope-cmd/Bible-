@@ -1,0 +1,6 @@
+{
+  "name": "Steadfast",
+  "description": "Content blocker, app lock, Bible and Quran reader, parental controls, and daily motivational notifications for recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
